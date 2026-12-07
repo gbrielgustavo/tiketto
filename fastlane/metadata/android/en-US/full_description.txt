@@ -1,0 +1,12 @@
+Tiketto is a lightweight, zero-telemetry Pomodoro and focus timer powered by a Rust core and native Jetpack Compose UI.
+
+Features:
+* Clean OLED-inspired circular dial with 60 radial progress segments
+* Focus, Short Break, and Long Break modes with presets (5, 10, 15, 25, 30, 45, 60, 90 min) plus custom durations (1-240 min)
+* Configurable Long Break interval (1-12 cycles), optional auto-start, and 2-stage Reset
+* Built-in synthetic tick-tock and bell sounds, plus custom audio file import (.wav, .mp3, .ogg, .flac)
+* 6 built-in themes including Neon Rainbow
+* Background foreground service with MediaStyle progress notification for screen-off sessions
+* Resizable 2x2 Home Screen Widget with native Chronometer countdown
+* Optional Keep Screen On while the app is visible
+* 100% offline, open-source (GPL-3.0), no ads, no tracking

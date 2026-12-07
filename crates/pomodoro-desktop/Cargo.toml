@@ -1,0 +1,16 @@
+[package]
+name = "tiketto"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/gbrielgustavo/tiketto"
+description = "Lightweight cross-platform Pomodoro desktop widget"
+
+[dependencies]
+pomodoro-core = { path = "../pomodoro-core" }
+eframe = { version = "0.31", default-features = true }
+egui = "0.31"
+rodio = "0.20"
+
+[target.'cfg(windows)'.build-dependencies]
+winresource = "0.1"

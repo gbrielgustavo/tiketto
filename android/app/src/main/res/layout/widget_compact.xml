@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Layer 1: Squircle body filling the cell so corner buttons always stay inside -->
+    <ImageView
+        android:id="@+id/widget_bg_squircle"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY"
+        android:contentDescription="@string/widget_compact_name" />
+
+    <!-- Layer 2: Perfect 1:1 circular OLED dial (never stretched) -->
+    <ImageView
+        android:id="@+id/widget_bg_dial"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginBottom="26dp"
+        android:scaleType="fitCenter"
+        android:contentDescription="@string/widget_compact_name" />
+
+    <!-- Center Dial Readout aligned to the exact same box as widget_bg_dial -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginBottom="26dp"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/widget_mode_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="FOCO"
+            android:textColor="#EB9430"
+            android:textSize="9.5sp"
+            android:textStyle="bold" />
+
+        <Chronometer
+            android:id="@+id/widget_chronometer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:countDown="true"
+            android:fontFamily="monospace"
+            android:textColor="#F5F5F7"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/widget_time_static"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:text="25:00"
+            android:textColor="#F5F5F7"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/widget_cycles_label"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ciclos: 0"
+            android:textColor="#949AA6"
+            android:textSize="9sp" />
+    </LinearLayout>
+
+    <!-- Bottom Corner Controls strictly inside squircle -->
+    <ImageButton
+        android:id="@+id/widget_btn_reset"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_gravity="bottom|start"
+        android:layout_marginStart="12dp"
+        android:layout_marginBottom="8dp"
+        android:background="@android:color/transparent"
+        android:contentDescription="Reset"
+        android:padding="3dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_reset" />
+
+    <ImageButton
+        android:id="@+id/widget_btn_skip"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="12dp"
+        android:layout_marginBottom="8dp"
+        android:background="@android:color/transparent"
+        android:contentDescription="Skip"
+        android:padding="3dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/ic_skip" />
+</FrameLayout>

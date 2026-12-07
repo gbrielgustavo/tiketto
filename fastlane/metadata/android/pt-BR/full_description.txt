@@ -1,0 +1,12 @@
+Tiketto é um timer Pomodoro leve e sem telemetria, com motor em Rust e interface nativa em Jetpack Compose.
+
+Recursos:
+* Mostrador circular estilo OLED com 60 segmentos radiais de progresso
+* Modos Foco, Descanso Curto e Descanso Longo com presets (5, 10, 15, 25, 30, 45, 60, 90 min) e duração personalizada (1-240 min)
+* Intervalo configurável para Descanso Longo (1-12 ciclos), início automático opcional e reinício em 2 etapas
+* Sons sintéticos embutidos de tic-tac e sino, além de importação de áudios personalizados (.wav, .mp3, .ogg, .flac)
+* 6 temas integrados, incluindo Neon Rainbow
+* Serviço em segundo plano com barra de progresso na notificação e tela de bloqueio (funciona com a tela desligada)
+* Widget 2x2 redimensionável para a tela inicial com contagem nativa
+* Opção de manter a tela ligada enquanto o app estiver aberto
+* 100% offline, código aberto (GPL-3.0), sem anúncios e sem rastreamento

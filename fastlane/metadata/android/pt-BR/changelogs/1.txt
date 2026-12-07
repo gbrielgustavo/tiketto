@@ -1,0 +1,5 @@
+Lançamento inicial do Tiketto:
+- Mostrador circular OLED com 60 segmentos radiais
+- Presets + durações personalizadas e intervalo configurável de descanso longo
+- Sons embutidos de tic-tac e sino + importação de áudios personalizados
+- 6 temas, serviço em segundo plano com barra MediaStyle e widget 2x2 na tela inicial

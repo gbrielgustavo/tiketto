@@ -1,0 +1,14 @@
+[package]
+name = "pomodoro-android"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+pomodoro-core = { path = "../pomodoro-core" }
+jni = "0.21"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"

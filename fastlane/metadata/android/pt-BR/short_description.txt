@@ -1,0 +1,1 @@
+Timer Pomodoro leve com mostrador OLED, som de tic-tac e widget na tela inicial

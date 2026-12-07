@@ -1,0 +1,5 @@
+Initial release of Tiketto:
+- OLED circular dial with 60 radial progress segments
+- Presets + custom durations, configurable long-break interval
+- Built-in tick-tock & bell sounds + custom audio import
+- 6 themes, background service with MediaStyle progress bar, and 2x2 Home Screen widget

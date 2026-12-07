@@ -1,0 +1,32 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+
+# Personal inspiration & extra sound packs
+/inspiration/
+/extra_sounds/
+/other sounds example/
+/sounds/
+
+# Android / Gradle build & local SDK config
+/android/.gradle/
+/android/build/
+/android/app/build/
+/android/local.properties
+/android/app/src/main/jniLibs/
+*.apk
+*.aab
+*.ap_
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+key.properties
+
+# IDEs & OS files
+/.idea/
+/.vscode/
+*.iml
+.DS_Store
+Thumbs.db

@@ -1,0 +1,42 @@
+Categories:
+  - Time
+License: GPL-3.0-or-later
+AuthorName: Gabriel Gustavo
+SourceCode: https://github.com/gbrielgustavo/tiketto
+IssueTracker: https://github.com/gbrielgustavo/tiketto/issues
+Changelog: https://github.com/gbrielgustavo/tiketto/releases
+
+AutoName: Tiketto
+
+RepoType: git
+Repo: https://github.com/gbrielgustavo/tiketto.git
+
+Builds:
+  - versionName: 0.1.0
+    versionCode: 1
+    commit: v0.1.0
+    subdir: android/app
+    sudo:
+      - apt-get update
+      - apt-get install -y curl
+    init:
+      - curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y
+      - export PATH="$HOME/.cargo/bin:$PATH"
+      - rustup target add aarch64-linux-android
+    prebuild:
+      - export PATH="$HOME/.cargo/bin:$PATH"
+      - NDK_BIN="$$NDK$$/toolchains/llvm/prebuilt/linux-x86_64/bin"
+      - export CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER="$NDK_BIN/aarch64-linux-android26-clang"
+      - export CC_aarch64_linux_android="$NDK_BIN/aarch64-linux-android26-clang"
+      - export AR_aarch64_linux_android="$NDK_BIN/llvm-ar"
+      - pushd ../.. && cargo build --release -p pomodoro-android --target aarch64-linux-android && popd
+      - mkdir -p src/main/jniLibs/arm64-v8a
+      - cp ../../target/aarch64-linux-android/release/libpomodoro_android.so src/main/jniLibs/arm64-v8a/
+    gradle:
+      - yes
+    ndk: 27.2.12479018
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 0.1.0
+CurrentVersionCode: 1
