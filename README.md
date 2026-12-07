@@ -4,6 +4,8 @@ A lightweight, native, cross-platform focus & Pomodoro timer for **Windows**, **
 
 No Electron, no WebView, minimal memory footprint, and an OLED-inspired physical desk-timer aesthetic.
 
+> **Project Scope:** I built Tiketto primarily as a daily-driver tool for my own workflow. I'm sharing it here with pre-built binaries in case anyone else finds it useful. While I plan to keep it working for my own setups (Windows, Linux, Android), I'm not actively taking feature requests or maintaining it as a full-time product — forks and PRs are welcome under GPLv3.
+
 ---
 
 ## Why Tiketto?
@@ -38,6 +40,17 @@ Most Pomodoro apps available today fall short in at least one critical area: the
 
 ---
 
+## Download
+
+Download the latest pre-built binaries directly or browse all versions on the [**GitHub Releases**](https://github.com/gbrielgustavo/tiketto/releases) page:
+
+| Platform | Direct Download | Quick Start |
+| :--- | :--- | :--- |
+| **Windows (x86_64)** | [**Download for Windows**](https://github.com/gbrielgustavo/tiketto/releases/latest/download/tiketto-windows-x86_64.zip) | Extract and run `tiketto.exe`. No installation required. |
+| **Linux (x86_64)** | [**Download for Linux**](https://github.com/gbrielgustavo/tiketto/releases/latest/download/tiketto-linux-x86_64.tar.gz) | Extract, run `chmod +x tiketto`, and execute `./tiketto`. |
+| **Android (arm64)** | [**Download APK**](https://github.com/gbrielgustavo/tiketto/releases/latest/download/tiketto-android.apk) | Open on your phone, allow unknown sources, and install. |
+---
+
 ## Features
 
 ### Desktop (Windows & Linux)
@@ -58,7 +71,6 @@ Most Pomodoro apps available today fall short in at least one critical area: the
 - **Audio Engine**:
   - Built-in lightweight synthetic WAV sounds (`Mechanical Tick/Tock`, `Soft Wood`, `Classic Bell`, `Soft Chime`).
   - Supports custom `.wav`, `.mp3`, `.ogg`, and `.flac` files (with automatic loop detection for long tick-tock tracks on desktop, and a file importer on Android).
-  - Extra ready-to-use audio samples are provided in [`extra_sounds/`](extra_sounds/).
 - **Themes & Editor**: 6 built-in themes (*Amber Cube*, *Crimson Arc*, *TickTime*, *Classic Time*, *Forest OLED*, *Neon Rainbow*) plus a live **Custom Theme Editor** with `.json` export/import on desktop.
 - **Multi-Language (i18n)**: Automatic OS language detection on first launch (`pt-BR` and `en`, defaulting to English for unsupported locales).
 
@@ -69,7 +81,6 @@ Most Pomodoro apps available today fall short in at least one critical area: the
 ```text
 .
 ├── assets/                  # App icon (.png / .ico) & embedded default WAVs
-├── extra_sounds/            # Optional extra tick/alarm files for manual loading
 ├── crates/
 │   ├── pomodoro-core/       # Shared Rust timer, config, themes & i18n
 │   ├── pomodoro-desktop/    # Windows & Linux egui/eframe widget
