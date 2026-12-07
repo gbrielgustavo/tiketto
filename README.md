@@ -46,9 +46,9 @@ Download the latest pre-built binaries directly or browse all versions on the [*
 
 | Platform | Direct Download | Quick Start |
 | :--- | :--- | :--- |
-| **Windows (x86_64)** | [**Download for Windows**](https://github.com/gbrielgustavo/tiketto/releases/latest/download/tiketto-windows-x86_64.zip) | Extract and run `tiketto.exe`. No installation required. |
+| **Windows (x86_64)** | [**Download for Windows**](https://github.com/gbrielgustavo/tiketto/releases/latest/download/tiketto-windows-x86_64.exe) | Extract and run `tiketto.exe`. No installation required. |
 | **Linux (x86_64)** | [**Download for Linux**](https://github.com/gbrielgustavo/tiketto/releases/latest/download/tiketto-linux-x86_64.tar.gz) | Extract, run `chmod +x tiketto`, and execute `./tiketto`. |
-| **Android (arm64)** | [**Download APK**](https://github.com/gbrielgustavo/tiketto/releases/latest/download/tiketto-android.apk) | Open on your phone, allow unknown sources, and install. |
+| **Android (arm64)** | [**Download APK**](https://github.com/gbrielgustavo/tiketto/releases/latest/download/tiketto-android-arm64.apk) | Open on your phone, allow unknown sources, and install. |
 ---
 
 ## Features
